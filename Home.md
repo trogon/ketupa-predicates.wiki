@@ -16,6 +16,3 @@
 * `{=, 31, 41}` - Number 31 is equals to number 41
 * `{=, $data, 41}` - Value of $data is equals to number 41
 * `{AND, {=, $data, 42}, {=,$user,11}}` - Value of $data is equals to number 41
-
-### Notes
-The variable parsing is not available at the moment, you can use string replace to insert values into predicate expression.
