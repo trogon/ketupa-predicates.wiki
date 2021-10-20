@@ -8,7 +8,7 @@
 
 ### Available predicates
 * `=` - equals, two arguments are equal
-* `HasFlag` - checks that number contains binary flag _(LeftArg & RightArg == RightArg)_
+* `HasFlag` - checks that number contains binary flag `(LeftArg & RightArg == RightArg)`
 * `NOT` - inverts logical value, changes True to False, and False to True
 * `OR` - combines two predicate, where one of two predicates has to be True
 * `AND` - combines two predicate, where both predicates has to be True
