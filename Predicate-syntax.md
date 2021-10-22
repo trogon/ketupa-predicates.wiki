@@ -17,8 +17,8 @@
 * `>=` - greater than or equal, first argument is greater than or equal to second argument
 ## Conditional logical predicates
 * `NOT` - inverts logical value, changes True to False, and False to True
-* `OR` - combines two predicate, where one of two predicates has to be True
-* `AND` - combines two predicate, where both predicates has to be True
+* `OR` - combines two or more predicates, where one of predicates has to be True
+* `AND` - combines two or more predicates, where all of predicates has to be True
 ## Text predicates
 * `IN` - sub-text is part of text, second argument contains first argument
 
