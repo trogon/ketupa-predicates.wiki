@@ -7,12 +7,9 @@
 * `$data` - External variable
 * `\` - Token escape, treats syntax characters as part of the text
 
-### Available predicates
-* `=` - equals, two arguments are equal
-* `HasFlag` - checks that number contains binary flag `(LeftArg & RightArg == RightArg)`
-* `NOT` - inverts logical value, changes True to False, and False to True
-* `OR` - combines two predicate, where one of two predicates has to be True
-* `AND` - combines two predicate, where both predicates has to be True
+### More information
+* [More about syntax](https://github.com/trogon/ketupa-predicates/wiki/Predicate-syntax)
+* [More about use in your application](https://github.com/trogon/ketupa-predicates/wiki/Library-usage-C%23)
 
 ### Examples
 * `{=, 31, 41}` - Number `31` is equal to number `41`
