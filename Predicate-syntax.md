@@ -22,28 +22,27 @@
 ## Text predicates
 * `IN` - sub-text is part of text, second argument contains first argument
 
+## Predicate examples
+* `{=, 31, 41}` - Number `31` is equal to number `41`
+* `{=, $data, 12\,33\, 12}` - Value of $data is equal to text `12,33, 12`
+* `{=, $data, 41}` - Value of $data is equal to number `41`
+* `{AND, {=, $data, 42}, {=,$user,11}}` - Value of $data is equal to number `42` and value of $user is equal to number `11`
+* `{OR, {=, $data, 42}, {=,$user,11}}` - Value of $data is equal to number `42` or value of $user is equal to number `11`
+
 # Variables
 The variable syntax allows to inject value during evaluation
 
 ## Array index
 The array index syntax allows to access value from the array
 
-### Example
-* `$users[4]` - access the user under index 4 and use it for evaluation
-* `$items[12][31]` - access the items under index 31 of item under index 12 and use it for evaluation
-
 ## Binary direct access
 The array index syntax allows to access single bit from a numeric types
 
-### Example
+### Variable examples
+* `$content` - use value of content variable for evaluation
+* `$users[4]` - access the user under index 4 and use it for evaluation
+* `$items[12][31]` - access the items under index 31 of item under index 12 and use it for evaluation
 * `$permission[3]` - access the 4th bit counting from the right, for number 43 (101011) it will return 1
-
-# Examples
-* `{=, 31, 41}` - Number `31` is equal to number `41`
-* `{=, $data, 12\,33\, 12}` - Value of $data is equal to text `12,33, 12`
-* `{=, $data, 41}` - Value of $data is equal to number `41`
-* `{AND, {=, $data, 42}, {=,$user,11}}` - Value of $data is equal to number `42` and value of $user is equal to number `11`
-* `{OR, {=, $data, 42}, {=,$user,11}}` - Value of $data is equal to number `42` or value of $user is equal to number `11`
 
 # Note
 All comparisons are done using string type. Next version expects to compare values using type specific methods.
