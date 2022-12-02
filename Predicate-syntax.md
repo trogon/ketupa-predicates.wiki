@@ -5,6 +5,52 @@
 * `$data` - External variable
 * `\` - Token escape, treats syntax characters as part of the text
 
+```
+Predicate_Expression
+    : Predicate | Predicate_Group
+    ;
+
+fragment Predicate_Group
+    : '{' Predicate '}'
+    ;
+
+fragment Predicate
+    : Predicate_Operand Predicate_Argument+
+    ;
+
+fragment Predicate_Operand
+    : 'HasFlag' | '=' | '<' | '<=' | '>' | '>=' | 'NOT' | 'OR' | 'AND' | 'IN'
+    ;
+
+fragment Predicate_Argument
+    : ',' (Constrant | Variable)
+    ;
+
+fragment Constrant
+    : (Constrant_Text | Constrant_Number)
+    ;
+
+fragment Constrant_Text
+    : [a-zA-Z0-9]+
+    ;
+
+fragment Constrant_Number
+    : [0-9\.]+
+    ;
+
+fragment Variable
+    : '$' Variable_Name Array_Index*
+    ;
+
+fragment Variable_Name
+    : [a-zA-Z0-9]+
+    ;
+
+fragment Array_Index
+    : '[' [0-9]+ ']'
+    ;
+```
+
 # Available predicates
 ## Binary predicates
 * `HasFlag` - checks that number contains binary flag `(LeftArg & RightArg == RightArg)`
