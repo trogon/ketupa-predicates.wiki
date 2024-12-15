@@ -56,6 +56,7 @@ fragment Array_Index
 * `HasFlag` - checks that number contains binary flag `(LeftArg & RightArg == RightArg)`
 ## Equality predicates
 * `=` - equals, two arguments are equal
+* `!=` - unequal, two arguments are not equal (from 1.0.7)
 ## Comparison predicates
 * `<` - less than, first argument is less than second argument
 * `>` - greater than, first argument is greater than second argument
