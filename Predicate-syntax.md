@@ -23,18 +23,18 @@ fragment Predicate_Operand
     ;
 
 fragment Predicate_Argument
-    : ',' (Constrant | Variable | Predicate_Group)
+    : ',' (Constant | Variable | Predicate_Group)
     ;
 
-fragment Constrant
-    : (Constrant_Text | Constrant_Number)
+fragment Constant
+    : (Constant_Text | Constant_Number)
     ;
 
-fragment Constrant_Text
+fragment Constant_Text
     : [a-zA-Z0-9]+
     ;
 
-fragment Constrant_Number
+fragment Constant_Number
     : [0-9\.]+
     ;
 
