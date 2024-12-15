@@ -23,7 +23,7 @@ fragment Predicate_Operand
     ;
 
 fragment Predicate_Argument
-    : ',' (Constrant | Variable)
+    : ',' (Constrant | Variable | Predicate_Group)
     ;
 
 fragment Constrant
